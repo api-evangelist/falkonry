@@ -64,45 +64,21 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Falkonry provides a Time Series AI Platform that enables resilient, mission‑critical operations by ingesting, visualizing, modeling, and deploying data‑driven insights. The platform offers real‑time anomaly detection, pattern discovery, and predictive analytics for industries such as defense, manufacturing, and observability, helping organizations improve reliability and reduce downtime.
+Falkonry provides a Time Series AI Platform that ingests, normalizes, aligns, enriches, analyzes and visualizes time‑series data for resilient, mission‑critical operations. The platform supports edge, cloud, on‑premises and air‑gap deployments across industries such as defense, manufacturing and IT observability. It offers pattern recognition, anomaly detection and actionable alerts, enabling organizations to improve asset availability, accelerate incident recovery and automate high‑speed field data analysis.
 
-**Areas:** Time Series AI · Anomaly Detection · Predictive Analytics · Manufacturing · Defense
+**Areas:** TimeSeriesAI · Analytics · AnomalyDetection · IndustrialIoT · ITObservability
 
 ## Falkonry on APIs.io
 
 Everything profiled for Falkonry is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/falkonry/](https://apis.io/providers/falkonry/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [Falkonry API](https://apis.io/apis/falkonry/falkonry-api-2/) — Falkonry provides a Time Series AI Platform API documented at their developer portal.
-- [Falkonry API](https://apis.io/apis/falkonry/falkonry-api/) — Falkonry API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+- [Falkonry API](https://apis.io/apis/falkonry/falkonry-api/) — Falkonry provides a Time Series AI Platform with APIs documented on their website.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### JSON Schema (6)
-
-The data models the API reads and writes.
-
-- [GetApi12AccountsXxxxxxxxxxxxxxLayoutnodesResponse](https://apis.io/schemas/falkonry/falkonry-get-api12-accounts-xxxxxxxxxxxxxx-layoutnodes-response/)
-- [GetApi12AccountsXxxxxxxxxxxxxxxConnectedsourcesResponse](https://apis.io/schemas/falkonry/falkonry-get-api12-accounts-xxxxxxxxxxxxxxx-connectedsources-response/)
-- [GetApi12AccountsXxxxxxxxxxxxxxxConnectedsourcesYyyyyyyyyyyyR](https://apis.io/schemas/falkonry/falkonry-get-api12-accounts-xxxxxxxxxxxxxxx-connectedsources-yyyyyyyyyyyy-r/)
-- [GetApi12AccountsXxxxxxxxxxxxxxxLayoutsLayoutidResponse](https://apis.io/schemas/falkonry/falkonry-get-api12-accounts-xxxxxxxxxxxxxxx-layouts-layoutid-response/)
-- [GetApi12AccountsXxxxxxxxxxxxxxxLayoutsYyyyyyyyyyyyyLayoutnod](https://apis.io/schemas/falkonry/falkonry-get-api12-accounts-xxxxxxxxxxxxxxx-layouts-yyyyyyyyyyyyy-layoutnod/)
-- [PostApi12AccountsXxxxxxxxxxxxxxxLayoutnodesResponse](https://apis.io/schemas/falkonry/falkonry-post-api12-accounts-xxxxxxxxxxxxxxx-layoutnodes-response/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Falkonry Context](https://apis.io/jsonld/falkonry/falkonry-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Falkonry API Rules](https://apis.io/rules/falkonry/falkonry-rules/)
 
 #### Security (2)
 
@@ -115,31 +91,29 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.falkonry.com)
-- [Documentation](https://docs.falkonry.ai)
-- [Getting started](https://docs.falkonry.ai/)
+- [Website](https://www.falkonry.com/)
 - [Compliance](https://trust.falkonry.com/)
 - [Privacy policy](https://www.falkonry.com/privacy)
 - [GitHub](https://github.com/Falkonry)
 
 ## API Evangelist rating
 
-**Kin Score 37.7** — thin · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 9.8** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.9 |
-| Contract quality | 53.5 |
-| Contract governance | 79.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 21.4 |
+| Developer ergonomics | 0.0 |
 | Access clarity | 21.3 |
 
-**Agent readiness 15.7** — agent-aware
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -166,7 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/falkonry/](https://apis.io/providers/falkonry/).
 
